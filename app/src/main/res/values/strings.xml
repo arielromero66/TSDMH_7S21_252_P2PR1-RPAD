@@ -1,0 +1,106 @@
+<resources>
+    <string name="txttemap1">CUESTIONARIO SOBRE BASES DE DATOS EN ISC</string>
+
+    <string name="p2t2">Test sobre Bases de Datos</string>
+
+    <string name="preg1">1.- ¿Qué es una base de datos?</string>
+    <string name="preg1r1">Un conjunto de programas de diseño gráfico</string>
+    <string name="preg1r2">Un conjunto organizado de información almacenada electrónicamente</string>
+    <string name="preg1r3">Una hoja de cálculo</string>
+
+    <string name="preg2">2.- ¿Qué significa la sigla “DBMS”?</string>
+    <string name="preg2r1">Data Base Management System</string>
+    <string name="preg2r2">Data Binary Memory Software</string>
+    <string name="preg2r3">Disk Backup Machine System</string>
+
+    <string name="preg3">3.- ¿Qué lenguaje se utiliza para gestionar bases de datos relacionales?</string>
+    <string name="preg3r1">SQL</string>
+    <string name="preg3r2">HTML</string>
+    <string name="preg3r3">CSS</string>
+
+    <string name="preg4">4.- ¿Cuál de los siguientes es un ejemplo de SGBD?</string>
+    <string name="preg4r1">MySQL</string>
+    <string name="preg4r2">Photoshop</string>
+    <string name="preg4r3">Android Studio</string>
+
+    <string name="preg5">5.- ¿Qué comando SQL se utiliza para obtener información de una tabla?</string>
+    <string name="preg5r1">SELECT</string>
+    <string name="preg5r2">INSERT</string>
+    <string name="preg5r3">UPDATE</string>
+
+    <string name="preg6">6.- ¿Qué comando SQL sirve para agregar un nuevo registro?</string>
+    <string name="preg6r1">INSERT INTO</string>
+    <string name="preg6r2">DELETE</string>
+    <string name="preg6r3">ALTER TABLE</string>
+
+    <string name="preg7">7.- ¿Qué tipo de clave identifica de forma única cada registro en una tabla?</string>
+    <string name="preg7r1">Clave foránea</string>
+    <string name="preg7r2">Clave primaria</string>
+    <string name="preg7r3">Clave duplicada</string>
+
+    <string name="preg8">8.- ¿Qué es una consulta SQL?</string>
+    <string name="preg8r1">Una pregunta hecha al sistema operativo</string>
+    <string name="preg8r2">Una instrucción que solicita información a la base de datos</string>
+    <string name="preg8r3">Un comando de red</string>
+
+    <string name="preg9">9.- ¿Qué relación existe entre las tablas en una base de datos relacional?</string>
+    <string name="preg9r1">Cada tabla es independiente</string>
+    <string name="preg9r2">Se relacionan mediante claves primarias y foráneas</string>
+    <string name="preg9r3">Se combinan por nombre</string>
+
+    <string name="preg10">10.- ¿Qué comando SQL elimina una tabla completa?</string>
+    <string name="preg10r1">DROP TABLE</string>
+    <string name="preg10r2">DELETE FROM</string>
+    <string name="preg10r3">TRUNCATE COLUMN</string>
+
+    <string name="preg11">11.- ¿Qué tipo de dato se usa para almacenar texto en SQL?</string>
+    <string name="preg11r1">VARCHAR</string>
+    <string name="preg11r2">INT</string>
+    <string name="preg11r3">DATE</string>
+
+    <string name="preg12">12.- ¿Qué hace la cláusula WHERE en una sentencia SQL?</string>
+    <string name="preg12r1">Ordena los resultados</string>
+    <string name="preg12r2">Filtra los registros según una condición</string>
+    <string name="preg12r3">Agrupa los registros</string>
+
+    <string name="preg13">13.- ¿Qué significa la normalización de bases de datos?</string>
+    <string name="preg13r1">Un proceso para eliminar redundancias de datos</string>
+    <string name="preg13r2">Una copia de seguridad automática</string>
+    <string name="preg13r3">Una técnica de compresión</string>
+
+    <string name="preg14">14.- ¿Qué es una clave foránea?</string>
+    <string name="preg14r1">Un identificador único dentro de la misma tabla</string>
+    <string name="preg14r2">Una clave que conecta una tabla con otra</string>
+    <string name="preg14r3">Una clave temporal</string>
+
+    <string name="preg15">15.- ¿Qué comando SQL se usa para modificar datos existentes?</string>
+    <string name="preg15r1">UPDATE</string>
+    <string name="preg15r2">SELECT</string>
+    <string name="preg15r3">INSERT</string>
+
+    <string name="preg16">16.- ¿Qué es una transacción en una base de datos?</string>
+    <string name="preg16r1">Un error del sistema</string>
+    <string name="preg16r2">Un conjunto de operaciones que se ejecutan como una sola unidad</string>
+    <string name="preg16r3">Un proceso de respaldo</string>
+
+    <string name="preg17">17.- ¿Qué significa el acrónimo “ACID”?</string>
+    <string name="preg17r1">Atomicity, Consistency, Isolation, Durability</string>
+    <string name="preg17r2">Active, Connected, Indexed, Data</string>
+    <string name="preg17r3">Advanced Code Integration Database</string>
+
+    <string name="preg18">18.- ¿Qué comando SQL crea una nueva tabla?</string>
+    <string name="preg18r1">CREATE TABLE</string>
+    <string name="preg18r2">ALTER TABLE</string>
+    <string name="preg18r3">INSERT TABLE</string>
+
+    <string name="preg19">19.- ¿Qué herramienta gráfica pertenece a MySQL para gestionar bases de datos?</string>
+    <string name="preg19r1">MySQL Workbench</string>
+    <string name="preg19r2">SQL Server Studio</string>
+    <string name="preg19r3">phpMaker</string>
+
+    <string name="preg20">20.- ¿Qué comando SQL elimina registros pero conserva la estructura de la tabla?</string>
+    <string name="preg20r1">DELETE FROM</string>
+    <string name="preg20r2">DROP TABLE</string>
+    <string name="preg20r3">REMOVE DATABASE</string>
+
+</resources>
